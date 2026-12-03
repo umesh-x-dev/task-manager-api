@@ -30,3 +30,7 @@ npm test
 docker build -t task-manager-api .
 docker run -p 3000:3000 task-manager-api
 ```
+**Live demo:** https://task-manager-api-t9rp.onrender.com/health
+**Docker Hub:** https://hub.docker.com/r/umesh12321/task-manager-api
+
+> The free Render plan sleeps when idle, so the first request may take about a minute.
